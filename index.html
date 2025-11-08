@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go-Surf</title>
+    <link rel="stylesheet" href="source/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="hero-background">
+            <p class="hero-background_text">GO</p>
+            <p class="hero-background_text">SURF</p>
+        </div>
+        <div class="hero-sidebar">
+            <div class="hero-sidebar_title">
+                <div class="title_rect"></div>
+                <p class="title_text">GO - SURF</p>
+            </div>
+            <div class="hero-sidebar_nav">
+                <a class="nav-element" href="#section-surf">
+                    <img class="nav-element_icon" src="source/icons/Surf.svg" />
+                    <p class="nav-element_text">Surf</p>
+                </a>
+                <a class="nav-element" href="#section-travel">
+                    <img class="nav-element_icon" src="source/icons/Travel.svg" />
+                    <p class="nav-element_text">Travel</p>
+                </a>
+                <a class="nav-element" href="#section-sleep">
+                    <img class="nav-element_icon" src="source/icons/Camp.svg" />
+                    <p class="nav-element_text">Sleep</p>
+                </a>
+                <a class="nav-element" href="#section-shop">
+                    <img class="nav-element_icon" src="source/icons/Surfboard.svg" />
+                    <p class="nav-element_text">Shop</p>
+                </a>
+            </div>
+            <div class="hero-sidebar_location">
+                <img width="24px" height="24px" src="source/icons/Search.svg" />
+                <div class="location-date">
+                    <p class="location-date_day">20</p>
+                    <p class="location-date_monthyear">06 | 2018</p>
+                </div>
+                <div class="location-place">
+                    <img width="11px" height="14px" src="source/icons/POI.svg" />
+                    <p class="location-place_city">California</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <img class="hero-content_map" src="source/icons/Map.svg" />
+            <img class="hero-content_arrows" src="source/icons/Arrows.svg">
+            <div class="hero-content_title">
+                <div class="title-element">
+                    <div class="title-prefix">
+                        <img src="source/icons/PrefixRect.svg" />
+                        <p class="title-prefix_text">Surf</p>
+                    </div>
+                    <p class="title-main">
+                        WEST SHORE
+                    </p>
+                </div>
+                <div class="title-element">
+                    <div class="title-prefix">
+                        <img src="source/icons/PrefixRect.svg" />
+                        <p class="title-prefix_text">Condition</p>
+                    </div>
+                    <p class="title-main_subtitle">
+                        RADICAL
+                    </p>
+                    <img src="source/icons/ArrowRight.svg" height="24px" width="24px" />
+                </div>
+            </div>
+            <div class="hero-content_footer">
+                <img class="footer_arrowdown" src="source/icons/Down Arrows.svg" />
+                <div class="footer-pagination">
+                    <div class="footer-pagination_element">
+                        <img width="200px" src="source/icons/HeroFooterUpperline.svg" />
+                        <div class="element-text">
+                            <p class="element-text_number">01</p>
+                            <p class="element-text_name">North Shore</p>
+                        </div>
+                    </div>
+                    <div class="footer-pagination_element">
+                        <img width="200px" src="source/icons/HeroFooterUpperline.svg" />
+                        <div class="element-text">
+                            <p class="element-text_number">02</p>
+                            <p class="element-text_name">South Shore</p>
+                        </div>
+                    </div>
+                    <div class="footer-pagination_element">
+                        <img width="200px" src="source/icons/HeroFooterSelected.svg" />
+                        <div class="element-text">
+                            <p class="element-text_number">03</p>
+                            <p class="element-text_name">West Shore</p>
+                        </div>
+                    </div>
+                    <div class="footer-pagination_element">
+                        <img width="200px" src="source/icons/HeroFooterUpperline.svg" />
+                        <div class="element-text">
+                            <p class="element-text_number">04</p>
+                            <p class="element-text_name">East Shore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="section-surf" class="surf">
+        <div class="background">
+            <div class="line first"></div>
+            <div class="line second"></div>
+            <div class="line third"></div>
+        </div>
+        <div class="block-title block-title_surf">
+            <img src="source/icons/SurfTitleUpperline.svg" />
+            <p class="block-title_text">
+                SURF
+            </p>
+        </div>
+        <p class="block-title_shadow block-title_shadow_surf">
+            SURF
+        </p>
+        <img class="surf-map" src="source/icons/Worldmap.svg" />
+        <div class="surf-currentlocation">
+            <div class="title-element">
+                <div class="title-prefix">
+                    <img src="source/icons/PrefixRect.svg" />
+                    <p class="title-prefix_text">CURRENT LOCATION</p>
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle">CALIFORNIA</p>
+                    <p class="title-main_splitter">|</p>
+                    <p class="title-main_subtitle">USA</p>
+                </div>
+            </div>
+        </div>
+        <img class="surf-poi" src="source/icons/POI_Shadow.svg" />
+        <div class="surf-coordinates">
+            <p class="vertical_text">
+                W
+            </p>
+            <img class="surf-coordinates_degree" src="source/icons/SurfCoordinatesDegSymbol.svg" />
+            <p class="vertical_text">
+                -118.2446
+            </p>
+            <p class="vertical_text">
+                N
+            </p>
+            <img class="surf-coordinates_degree" src="source/icons/SurfCoordinatesDegSymbol.svg" />
+            <p class="vertical_text">
+                34.0501
+            </p>
+        </div>
+        <div class="surf-shores">
+            <img class="shores_arrows" src="source/icons/Arrows.svg" />
+            <div class="shores-collage">
+                <div class="collage-element collage-first">
+                    <img class="collage_image image_shadowed" src="source/images/Malibu beach.jpg" />
+                    <p class="collage_title">MALIBU<br>BEACH</p>
+                    <div class="collage-subtitle_container">
+                        <p class="collage-subtitle_text">USA</p>
+                        <p class="collage-subtitle_divider">|</p>
+                        <p class="collage-subtitle_text">CALIFORNIA</p>
+                    </div>
+                </div>
+                <div class="collage-element collage-second">
+                    <img class="collage_image" src="source/images/Airlie beach.jpg" />
+                    <p class="collage_title">AIRLIE<br>BEACH</p>
+                    <div class="collage-subtitle_container">
+                        <p class="collage-subtitle_text">AUSTRALIA</p>
+                        <p class="collage-subtitle_divider">|</p>
+                        <p class="collage-subtitle_text">QUEENSLAND</p>
+                    </div>
+                    <div class="button-further collage-selected">
+                        <div class="button-further_rectangle"></div>
+                        <p class="button-further_text">VIEW - SURF</p>
+                        <img class="button-further_arrow" height="22px" src="source/icons/ArrowRight.svg" />
+                    </div>
+                </div>
+                <div class="collage-element collage-third">
+                    <img class="collage_image image_shadowed" src="source/images/Cloud nine.jpg" />
+                    <p class="collage_title">CLOUD<br>NINE</p>
+                    <div class="collage-subtitle_container">
+                        <p class="collage-subtitle_text">PHILLIPINES</p>
+                        <p class="collage-subtitle_divider">|</p>
+                        <p class="collage-subtitle_text">SIARGAO</p>
+                    </div>
+                </div>
+                <div class="collage-element collage-fourth">
+                    <img class="collage_image image_shadowed" src="source/images/Vieux boucau.jpg" />
+                    <p class="collage_title">VIEUX<br>BOUCAU</p>
+                    <div class="collage-subtitle_container">
+                        <p class="collage-subtitle_text">FRANCE</p>
+                        <p class="collage-subtitle_divider">|</p>
+                        <p class="collage-subtitle_text">HOSSEGOR</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="section-travel" class="travel">
+        <div class="background">
+            <div class="line first"></div>
+            <div class="line second"></div>
+            <div class="line third"></div>
+        </div>
+        <div class="block-title">
+            <img src="source/icons/SurfTitleUpperline.svg" />
+            <p class="block-title_text">
+                TRAVEL
+            </p>
+        </div>
+        <p class="block-title_shadow">
+            TRAVEL
+        </p>
+        <img class="travel-image" src="source/images/Travel Image.png"/>
+        <div class="right-title">
+            <div class="title-element">
+                <div class="title-prefix">
+                    <img src="source/icons/PrefixRect.svg" />
+                    <p class="title-prefix_text">SHORE</p>
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle">AIRLIE BEACH</p>
+                    <p class="title-main_splitter">|</p>
+                    <p class="title-main_subtitle">AUSTRALIA</p>
+                </div>
+            </div>
+            <img class="right-title_arrows" src="source/icons/Arrows.svg" />
+        </div>
+        <img class="right-image" src="source/images/DuckingRotatedAirplane.png" />
+        <div class="left-title">
+            <div class="title-element" style="align-items: flex-start;">
+                <div class="title-prefix">
+                    <p class="title-prefix_text">AIRLINE</p>
+                    <img src="source/icons/PrefixRect.svg" />
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle">VIRGIN AUSTRALIA</p>
+                    <img class="virgin" src="source/images/Virgin.png" />
+                </div>
+            </div>
+        </div>
+        <div class="section-info">
+            <div class="info-element">
+                <p class="vertical_text">DESTINATION</p>
+                <p class="title-main_subtitle info-element_name">QUEENSLAND<br>AUSTRALIA</p>
+            </div>
+            <div class="info-element">
+                <p class="vertical_text">DISTANCE</p>
+                <p class="title-main_subtitle info-element_name">7,065 Miles</p>
+            </div>
+            <div class="info-element">
+                <p class="vertical_text">TRAVEL TIME</p>
+                <p class="title-main_subtitle info-element_name">23 Hours<br>5 Minutes</p>
+            </div>
+            <div class="info-element">
+                <p class="vertical_text">PRICING</p>
+                <p class="title-main_subtitle info-element_name">$1,976 USD</p>
+                <p class="title-main_subsubtitle">Round Trip</p>
+            </div>
+        </div>
+        <img class="travel-cocktail" src="source/images/Cocktail.png" />
+        <div class="travel-further">
+            <div class="button-further travel-further_button">
+                <div class="button-further_rectangle travel-further_rectangle"></div>
+                <p class="button-further_text">BOOK - FLIGHT</p>
+                <img class="button-further_arrow" height="22px" src="source/icons/ArrowRight.svg" />
+            </div>
+        </div>
+    </section>
+    <section id="section-sleep" class="sleep">
+        <div class="background">
+            <div class="line first"></div>
+            <div class="line second"></div>
+            <div class="line third"></div>
+        </div>
+        <div class="block-title">
+            <img src="source/icons/SurfTitleUpperline.svg" />
+            <p class="block-title_text">
+                SLEEP
+            </p>
+        </div>
+        <p class="block-title_shadow">
+            SLEEP
+        </p>
+        <img class="sleep-image" src="source/images/Sleep Image.png" />
+        <div class="right-title">
+            <div class="title-element">
+                <div class="title-prefix">
+                    <img src="source/icons/PrefixRect.svg" />
+                    <p class="title-prefix_text">RESORTS</p>
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle">AUBERGE</p>
+                    <p class="title-main_splitter">|</p>
+                    <p class="title-main_subtitle">AUSTRALIA</p>
+                </div>
+            </div>
+            <img class="right-title_arrows" src="source/icons/Arrows.svg" />
+        </div>
+        <img class="right-image" src="source/images/Hammock.png" />
+        <div class="left-title">
+            <div class="title-element" style="align-items: flex-start;">
+                <div class="title-prefix">
+                    <p class="title-prefix_text">RATING</p>
+                    <img src="source/icons/PrefixRect.svg" />
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle">EXCELLENT</p>
+                    <img class="starts" src="source/images/Star.svg" />
+                </div>
+            </div>
+        </div>
+        <img class="sleep-flower sleep-flower_first" src="source/images/Frangipani Copy.png" />
+        <img class="sleep-flower sleep-flower_second" src="source/images/Frangipani.png" />
+        <div class="section-info">
+            <div class="info-element">
+                <p class="vertical_text">RESORT</p>
+                <p class="title-main_subtitle info-element_name">AUBERGE<br>AUSTRALIA</p>
+            </div>
+            <div class="info-element">
+                <p class="vertical_text"># OF NIGHTS</p>
+                <p class="title-main_subtitle info-element_name">5 NIGHTS</p>
+                <img class="info-element_subimage" src="source/images/Plus Minus Copy.svg" />
+            </div>
+            <div class="info-element">
+                <p class="vertical_text"># OF GUESTS</p>
+                <p class="title-main_subtitle info-element_name">4 GUESTS</p>
+                <img class="info-element_subimage" src="source/images/Plus Minus Copy.svg" />
+            </div>
+            <div class="info-element">
+                <p class="vertical_text">PRICING</p>
+                <p class="title-main_subtitle info-element_name">$349 USD</p>
+                <p class="title-main_subsubtitle sleep-title_subsubtitle">PER NIGHT</p>
+            </div>
+        </div>
+        <div class="sleep-further">
+            <div class="button-further sleep-further_button">
+                <div class="button-further_rectangle sleep-further_rectangle"></div>
+                <p class="button-further_text">BOOK - STAY</p>
+                <img class="button-further_arrow" height="22px" src="source/icons/ArrowRight.svg" />
+            </div>
+        </div>
+    </section>
+    <section id="section-shop" class="shop">
+        <div class="background">
+            <div class="line first"></div>
+            <div class="line second"></div>
+            <div class="line third"></div>
+        </div>
+        <div class="block-title">
+            <img src="source/icons/SurfTitleUpperline.svg" />
+            <p class="block-title_text">
+                SHOP
+            </p>
+        </div>
+        <p class="block-title_shadow">
+            SHOP
+        </p>
+        <img class="shop-arrows" src="source/icons/Arrows.svg" />
+        <img class="shop-image" src="source/images/Shop Image.png" />
+        <div class="left-title shop-title">
+            <div class="title-element" style="align-items: flex-start;">
+                <div class="title-prefix">
+                    <p class="title-prefix_text">STYLE</p>
+                    <img src="source/icons/PrefixRect.svg" />
+                </div>
+                <div class="title-main_container">
+                    <p class="title-main_subtitle shop-main_subtitle">North Nugget TT<br>Surfboard</p>
+                </div>
+            </div>
+        </div>
+        <div class="left-title shop-price">
+            <img src="source/images/Star.svg">
+            <div class="price-number">
+                <p class="price-number_dolls">$799</p>
+                <p class="price-number_cents">99</p>
+            </div>
+        </div>
+        <div class="shop-further">
+            <div class="button-further shop-further_button">
+                <div class="button-further_rectangle shop-further_rectangle"></div>
+                <p class="button-further_text">DROP - IN</p>
+                <img class="button-further_arrow" height="22px" src="source/icons/ArrowRight.svg" />
+            </div>
+        </div>
+        <div class="shop-board">
+            <img src="source/images/Surfboard.png" width="228px" height="695px" />
+            <div class="point point_first">
+                <img class="point_oval" src="source/icons/Oval 4.svg" />
+                <img class="point_symbol" src="source/icons/Minus.svg" />
+            </div>
+            <div class="point point_second">
+                <img class="point_oval" src="source/icons/Oval 4.svg" />
+                <img class="point_symbol" src="source/icons/Plus.svg" />
+            </div>
+            <div class="point point_third">
+                <img class="point_oval" src="source/icons/Oval 4.svg" />
+                <img class="point_symbol" src="source/icons/Plus.svg" />
+            </div>
+            <div class="board-info">
+                <img src="source/icons/LongWhiteStripe.svg" width="80px" />
+                <p class="board-info_text">Double Concave with<br>Vee Shape low point</p>
+            </div>
+        </div>
+        <div class="shop-extras">
+            <p class="extras_text">
+                EXTRAS
+            </p>
+            <div class="extras-content">
+                <img src="source/images/Wax.png" width="106px" height="108px" />
+                <img src="source/images/Bracelet.png" width="120px" height="81px" />
+                <p class="extras-content_text">SEX WAX</p>
+                <p class="extras-content_text">PURA VIDA</p>
+                <p class="extras-content_price">$24.99</p>
+                <p class="extras-content_price">$27.99</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="background background_footer">
+            <div class="line first"></div>
+            <div class="line second"></div>
+            <div class="line third"></div>
+        </div>
+        <div class="footer-further">
+            <div class="button-further footer-further_button">
+                <div class="button-further_rectangle footer-further_rectangle"></div>
+                <p class="button-further_text">GO - SURF</p>
+            </div>
+        </div>
+        <p class="footer-copyright">© Go-Surf 2018. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
